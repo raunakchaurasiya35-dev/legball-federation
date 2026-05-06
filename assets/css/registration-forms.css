@@ -1,0 +1,158 @@
+/* Registration Forms Page Specific Styles - Premium Redesign */
+
+:root {
+    --form-teal: #006064;
+    --form-orange: #ff6f00;
+    --form-light: #e0f2f1;
+    --card-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* Inner Banner */
+.inner-banner {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.inner-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 96, 100, 0.9), rgba(0, 96, 100, 0.9)), url('https://images.unsplash.com/photo-1586281380349-632531db7ed4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.banner-title {
+    font-family: var(--font-heading);
+    font-size: 56px;
+    font-weight: 800;
+    text-transform: uppercase;
+    position: relative;
+    z-index: 2;
+}
+
+/* Grid Layout */
+.forms-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.form-card {
+    background: var(--white);
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    position: relative;
+    overflow: hidden;
+}
+
+.form-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--form-teal);
+}
+
+.file-icon {
+    font-size: 40px;
+    color: var(--form-teal);
+    margin-bottom: 20px;
+}
+
+.form-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--form-orange);
+    color: var(--white);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+.form-card h4 {
+    color: var(--form-teal);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.form-meta {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.download-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px;
+    background: var(--form-light);
+    color: var(--form-teal);
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.download-btn:hover {
+    background: var(--form-teal);
+    color: var(--white);
+}
+
+/* Instruction Section */
+.guide-box {
+    background: var(--form-teal);
+    color: var(--white);
+    padding: 60px;
+    border-radius: 40px;
+}
+
+.guide-step {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.step-circle {
+    width: 50px;
+    height: 50px;
+    background: var(--form-orange);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .forms-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .forms-grid { grid-template-columns: 1fr; }
+    .banner-title { font-size: 38px; }
+    .guide-box { padding: 30px; }
+}

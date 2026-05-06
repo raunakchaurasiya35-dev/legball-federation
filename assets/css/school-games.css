@@ -1,0 +1,165 @@
+/* School Games Page Specific Styles - Premium Redesign */
+
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --card-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    --transition: all 0.3s ease;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* Inner Banner */
+.inner-banner {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.inner-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.banner-title {
+    font-family: var(--font-heading);
+    font-size: 56px;
+    font-weight: 800;
+    text-transform: uppercase;
+    position: relative;
+    z-index: 2;
+}
+
+/* SGFI Recognition */
+.sgfi-box {
+    background: #f8f9fa;
+    padding: 60px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    border: 1px solid #eee;
+}
+
+.sgfi-logo {
+    width: 150px;
+    height: 150px;
+    background: var(--white);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.sgfi-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Tournament Grid */
+.school-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.school-card {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    border: 1px solid #f0f0f0;
+    transition: var(--transition);
+}
+
+.school-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--orange);
+    box-shadow: var(--card-shadow);
+}
+
+.school-card i {
+    font-size: 40px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* Benefits Section */
+.benefits-box {
+    background: var(--primary);
+    padding: 80px 0;
+    color: var(--white);
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.benefit-item {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.benefit-item i {
+    font-size: 30px;
+    color: var(--orange);
+}
+
+/* Upcoming List */
+.event-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.event-row {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #eee;
+}
+
+.event-row .date {
+    background: #fff3e0;
+    color: #ef6c00;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .school-grid { grid-template-columns: repeat(2, 1fr); }
+    .benefit-grid { grid-template-columns: 1fr; }
+    .sgfi-box { flex-direction: column; text-align: center; }
+}
+
+@media (max-width: 600px) {
+    .school-grid { grid-template-columns: 1fr; }
+    .event-row { flex-direction: column; gap: 15px; text-align: center; }
+    .banner-title { font-size: 38px; }
+}

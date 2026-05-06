@@ -1,0 +1,145 @@
+/* Coach Registration Page Specific Styles - Premium Redesign */
+
+:root {
+    --coach-green: #1b5e20;
+    --coach-gold: #ffc107;
+    --card-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* Inner Banner */
+.inner-banner {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.inner-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(27, 94, 32, 0.8), rgba(27, 94, 32, 0.8)), url('https://images.unsplash.com/photo-1526676037777-05a232554f77?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.banner-title {
+    font-family: var(--font-heading);
+    font-size: 56px;
+    font-weight: 800;
+    text-transform: uppercase;
+    position: relative;
+    z-index: 2;
+}
+
+/* Licensing Grid */
+.license-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.license-card {
+    background: var(--white);
+    padding: 45px;
+    border-radius: 40px;
+    text-align: center;
+    box-shadow: var(--card-shadow);
+    border: 1px solid #eee;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.license-card:hover {
+    transform: translateY(-12px);
+    border-color: var(--coach-green);
+}
+
+.license-level {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--coach-green);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Coaching Pillars */
+.pillar-box {
+    background: #f1f8e9;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    border-left: 5px solid var(--coach-green);
+}
+
+.pillar-icon {
+    font-size: 35px;
+    color: var(--coach-green);
+    margin-bottom: 15px;
+}
+
+/* Form Styles */
+.reg-box {
+    background: var(--white);
+    border-radius: 40px;
+    padding: 60px;
+    box-shadow: var(--card-shadow);
+}
+
+.form-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.form-control {
+    border: 2px solid #f0f0f0;
+    border-radius: 15px;
+    padding: 15px 20px;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--coach-green);
+    background: #f9fff9;
+    box-shadow: none;
+}
+
+/* Sidebar List */
+.sidebar-list li {
+    padding: 12px 0;
+    border-bottom: 1px dashed #ddd;
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sidebar-list i {
+    color: var(--coach-green);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .license-grid { grid-template-columns: repeat(2, 1fr); }
+    .main-grid { grid-template-columns: 1fr !important; }
+}
+
+@media (max-width: 600px) {
+    .license-grid { grid-template-columns: 1fr; }
+    .banner-title { font-size: 38px; }
+    .reg-box { padding: 30px; }
+}

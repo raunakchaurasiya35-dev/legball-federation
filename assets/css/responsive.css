@@ -1,0 +1,80 @@
+/* Advanced Responsive Fixes */
+
+@media(min-width: 1920px){
+    .container{
+        max-width: 1850px;
+    }
+}
+
+@media(max-width: 1366px){
+    .container{
+        max-width: 1280px;
+    }
+}
+
+@media(max-width: 1200px) {
+    .nav-links > li > a {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+}
+
+@media(max-width: 992px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .nav-links {
+        padding: 10px 0;
+    }
+    
+    .nav-links > li > a {
+        padding: 8px 10px;
+        white-space: normal;
+        text-align: center;
+    }
+    
+    .section-title {
+        font-size: 24px;
+    }
+}
+
+@media(max-width: 768px){
+    .container{
+        padding: 0 15px;
+    }
+    
+    .hero-content h1 {
+        font-size: 32px;
+    }
+    
+    .hero-content p {
+        font-size: 16px;
+    }
+    
+    .footer-links-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .f-contact li {
+        justify-content: center;
+    }
+}
+
+@media(max-width: 480px){
+    .logo-img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .logo-text h1 {
+        font-size: 18px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+    }
+}

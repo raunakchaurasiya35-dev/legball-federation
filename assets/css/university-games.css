@@ -1,0 +1,165 @@
+/* University Games Page Specific Styles - Premium Redesign */
+
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --card-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+/* Inner Banner */
+.inner-banner {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.inner-banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1541339907198-e08756ebafe3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.banner-title {
+    font-family: var(--font-heading);
+    font-size: 56px;
+    font-weight: 800;
+    text-transform: uppercase;
+    position: relative;
+    z-index: 2;
+}
+
+/* AIU Box */
+.aiu-box {
+    background: var(--white);
+    padding: 60px;
+    border-radius: 40px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 50px;
+    align-items: center;
+    box-shadow: var(--card-shadow);
+    border: 1px solid #f0f0f0;
+}
+
+.aiu-badge {
+    background: #f8f9fa;
+    height: 200px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    color: var(--primary);
+    border: 2px dashed #ddd;
+}
+
+/* University Grid */
+.uni-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.uni-card {
+    background: #f8f9fa;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    transition: var(--transition);
+    border: 1px solid transparent;
+}
+
+.uni-card:hover {
+    background: var(--white);
+    transform: translateY(-10px);
+    border-color: var(--orange);
+    box-shadow: var(--card-shadow);
+}
+
+.uni-card i {
+    font-size: 40px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* Eligibility Section */
+.elig-section {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.elig-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.elig-item {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.elig-item i {
+    font-size: 24px;
+    color: var(--orange);
+}
+
+/* Champions List */
+.uni-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.uni-table th {
+    background: #f8f9fa;
+    padding: 20px;
+    text-align: left;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.uni-table td {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.winner-text {
+    font-weight: 700;
+    color: var(--orange);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .aiu-box { grid-template-columns: 1fr; text-align: center; }
+    .uni-grid { grid-template-columns: repeat(2, 1fr); }
+    .elig-list { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+    .uni-grid { grid-template-columns: 1fr; }
+    .banner-title { font-size: 38px; }
+}
