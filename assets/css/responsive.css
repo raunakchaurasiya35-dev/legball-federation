@@ -12,6 +12,12 @@
     }
 }
 
+@media(max-width: 1200px){
+    .container{
+        padding: 0 40px;
+    }
+}
+
 @media(max-width: 1200px) {
     .nav-links > li > a {
         padding: 10px 8px;
@@ -20,6 +26,10 @@
 }
 
 @media(max-width: 992px) {
+    .container {
+        padding: 0 30px;
+    }
+
     .header-container {
         flex-direction: column;
         text-align: center;
