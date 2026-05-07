@@ -1,90 +1,286 @@
-/* Advanced Responsive Fixes */
+/* ==========================================
+   Legball Federation - Responsive Styles
+   ========================================== */
 
-@media(min-width: 1920px){
-    .container{
-        max-width: 1850px;
+/* 1. Desktop (1440px - 1920px) */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
     }
 }
 
-@media(max-width: 1366px){
-    .container{
-        max-width: 1280px;
+@media (min-width: 1920px) {
+    .container {
+        max-width: 1800px;
     }
 }
 
-@media(max-width: 1200px){
-    .container{
+/* 2. Laptop (1024px - 1439px) */
+@media (max-width: 1439px) {
+    .container {
+        max-width: 1200px;
         padding: 0 40px;
     }
-}
-
-@media(max-width: 1200px) {
+    
     .nav-links > li > a {
-        padding: 10px 8px;
-        font-size: 12px;
+        padding: 15px 10px;
+        font-size: 13px;
     }
 }
 
-@media(max-width: 992px) {
+/* 3. Tablet (768px - 1023px) */
+@media (max-width: 1023px) {
     .container {
+        max-width: 960px;
         padding: 0 30px;
+    }
+
+    body {
+        padding-top: 140px;
     }
 
     .header-container {
         flex-direction: column;
-        text-align: center;
-        gap: 20px;
-    }
-    
-    .nav-links {
-        padding: 10px 0;
-    }
-    
-    .nav-links > li > a {
-        padding: 8px 10px;
-        white-space: normal;
+        gap: 15px;
         text-align: center;
     }
-    
-    .section-title {
-        font-size: 24px;
-    }
-}
 
-@media(max-width: 768px){
-    .container{
-        padding: 0 15px;
+    .main-nav {
+        top: 140px; /* Adjust based on new header height */
     }
-    
-    .hero-content h1 {
-        font-size: 32px;
-    }
-    
-    .hero-content p {
-        font-size: 16px;
-    }
-    
-    .footer-links-grid {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-    
-    .f-contact li {
+
+    .logo-box {
         justify-content: center;
     }
+
+    .header-right {
+        justify-content: center;
+    }
+
+    /* Stacking Grids */
+    .obj-grid, .cs-grid, .gal-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .timeline-wrapper {
+        display: none; /* Timeline often hard to make responsive, hide or simplify */
+    }
+
+    .init-card {
+        flex-direction: column;
+    }
+
+    .stats-wrapper {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
-@media(max-width: 480px){
+/* 4. Mobile (320px - 767px) */
+@media (max-width: 767px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    body {
+        padding-top: 100px;
+    }
+
+    .header {
+        padding: 10px 0;
+    }
+
     .logo-img {
         width: 60px;
         height: 60px;
     }
-    
+
     .logo-text h1 {
         font-size: 18px;
     }
-    
+
+    .logo-text p {
+        font-size: 12px;
+    }
+
+    .header-right {
+        display: none; /* Hide secondary logos on mobile to save space */
+    }
+
+    /* Mobile Menu - Hamburger */
+    .menu-toggle {
+        display: block !important;
+        background: transparent;
+        border: none;
+        color: var(--white);
+        font-size: 24px;
+        cursor: pointer;
+        padding: 15px;
+    }
+
+    .main-nav {
+        top: 80px;
+    }
+
+    .nav-links {
+        display: none; /* Hidden by default */
+        flex-direction: column;
+        background: var(--primary-light);
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links > li {
+        width: 100%;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .nav-links > li > a {
+        padding: 15px 20px;
+        width: 100%;
+    }
+
+    .dropdown {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        display: none;
+        background: rgba(0,0,0,0.1);
+        box-shadow: none;
+        border-top: none;
+    }
+
+    .has-drop.active .dropdown {
+        display: block;
+    }
+
+    .dropdown li a {
+        padding-left: 40px;
+        color: var(--white);
+    }
+
+    /* Hero */
+    .hero {
+        height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
     .hero-buttons {
         flex-direction: column;
+        gap: 10px;
+    }
+
+    /* Leadership */
+    .leader-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .leader-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    /* Stats */
+    .stats-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    /* Gallery */
+    .gal-subgrid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+    .footer-links-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .f-col {
+        text-align: center;
+    }
+
+    .f-contact li {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    /* Inner Page Specifics */
+    .inner-banner {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .banner-title {
+        font-size: 28px;
+    }
+
+    .section-padding {
+        padding: 40px 0;
+    }
+
+    .fed-grid, .values-grid, .aff-logos, .tourney-grid, .reg-form, .contact-grid {
+        grid-template-columns: 1fr !important;
+        gap: 30px;
+    }
+
+    .fed-image-box {
+        margin-bottom: 20px;
+    }
+
+    .fed-stats-row {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .value-card {
+        padding: 20px;
+    }
+
+    /* Tables */
+    .results-table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin-bottom: 20px;
+    }
+
+    .results-table {
+        min-width: 600px;
+    }
+
+    /* Forms */
+    .form-grid {
+        grid-template-columns: 1fr !important;
+        gap: 15px;
+    }
+
+    .form-group.full-width {
+        grid-column: span 1 !important;
+    }
+
+    .submit-btn {
+        width: 100%;
     }
 }
